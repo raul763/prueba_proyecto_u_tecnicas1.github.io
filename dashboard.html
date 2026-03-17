@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Medentra - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Medentra</h1>
+    </header>
+
+    <!-- Contenedor principal -->
+    <div class="dashboard-container">
+
+        <!-- Menú lateral -->
+        <nav class="menu-lateral">
+            <ul>
+                <li><a href="#" onclick="mostrarSeccion('ia')">Consulta IA médica</a></li>
+                <li><a href="#" onclick="mostrarSeccion('historial')">Historial Médico</a></li>
+                <li><a href="#" onclick="mostrarSeccion('consultas')">Historial de Consultas</a></li>
+                <li><a href="#" onclick="cerrarSesion()">Cerrar sesión</a></li> <!-- Nueva opción -->
+                <nav class="menu-lateral">
+    
+</nav>
+            </ul>
+        </nav>
+
+        <!-- Contenido principal -->
+        <main class="contenido-principal">
+
+            <!-- Consulta IA médica -->
+            <div id="ia" class="seccion" style="display: none;">
+                <h2>Consulta IA Médica</h2>
+             
+                <h3>Síntomas</h3>
+                <p>Para tener un chequeo más preciso, describe tus síntomas de la manera más clara y específica posible.</p>
+                <textarea id="input_sintomas" rows="4" cols="50" placeholder="Describe tus síntomas aquí..."></textarea><br><br>
+               <h4>Adjuntar imagen (opcional)</h4>
+<p>Si deseas, sube una imagen para que la IA la analice junto con tu historial médico.</p>
+<input type="file" id="input_imagen" accept="image/*"><br><br>
+                <button id="btn_generar">Generar chequeo</button><br><br>
+                <textarea id="output_chequeo" rows="6" cols="50" readonly placeholder="El resultado del chequeo aparecerá aquí..."></textarea><br><br>
+                 <div class="disclaimer">
+    <span>Este chequeo no sustituye la evaluación de un profesional de la salud.</span>
+</div>
+               
+            </div>
+
+            <!-- Historial Médico -->
+            <div id="historial" class="seccion" style="display: none;">
+                <h2>Historial Médico</h2>
+
+                <fieldset>
+                    <legend>Datos Personales</legend>
+                    <p>Nombre completo: Juan Pérez</p>
+                    <p>Edad: 30</p>
+                    <p>Fecha de nacimiento: 1996-05-12</p>
+                    <p>Sexo: Masculino</p>
+                    <p>Altura: 175 cm</p>
+                    <p>Peso: 70 kg</p>
+                    <p>Tipo de sangre: O+</p>
+                    <p>Teléfono de contacto: 555-1234</p>
+                    <p>Contacto de emergencia: María Pérez</p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Historial Médico</legend>
+                    <p>Enfermedades diagnosticadas: Ninguna</p>
+                    <p>Cirugías previas: Apéndice (2018)</p>
+                    <p>Hospitalizaciones previas: Ninguna</p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Medicamentos y Alergias</legend>
+                    <p>Medicamentos que toma actualmente: Ninguno</p>
+                    <p>Alergias conocidas: Penicilina</p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Estilo de Vida</legend>
+                    <p>Fuma: No</p>
+                    <p>Consume alcohol: Sí</p>
+                    <p>Frecuencia de ejercicio: 3 veces por semana</p>
+                    <p>Horas de sueño diarias: 7</p>
+                    <p>Dieta: Equilibrada, sin restricciones</p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Salud Mental</legend>
+                    <p>Ansiedad: No</p>
+                    <p>Depresión: No</p>
+                    <p>Estrés prolongado: Sí</p>
+                    <p>Problemas para dormir: No</p>
+                </fieldset>
+
+            </div>
+
+        </main>
+
+    </div>
+    <div id="consultas" class="seccion" style="display: none;">
+    <h2>Historial de Consultas IA</h2>
+
+    <div class="consulta">
+        <p><strong>Fecha:</strong> 2026-03-16</p>
+        <p><strong>Síntomas:</strong> Dolor de cabeza y fiebre</p>
+        <p><strong>Respuesta IA:</strong> Posible gripe. Se recomienda descanso y líquidos.</p>
+    </div>
+
+    <hr>
+
+    <div class="consulta">
+        <p><strong>Fecha:</strong> 2026-03-15</p>
+        <p><strong>Síntomas:</strong> Dolor en el pecho leve</p>
+        <p><strong>Respuesta IA:</strong> Consultar con un médico si persiste.</p>
+    </div>
+</div>
+<div id="consultas" class="seccion" style="display: none;">
+    <h2>Historial de Consultas IA</h2>
+    <div id="lista_consultas"></div>
+</div>
+   
+
+    <!-- Script externo -->
+    <script src="script.js"></script>
+
+</body>
+</html>

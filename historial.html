@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Medentra - Historial Médico</title>
+</head>
+<body>
+
+    <h1>Formulario de Informe Médico</h1>
+    <fieldset>
+    <legend>Información Importante</legend>
+    <p>
+        Estamos recopilando estos datos con el fin de generar un informe médico completo y personalizado, 
+        que nos permitirá conocer su historial de salud, estilo de vida y posibles riesgos, 
+        garantizando un seguimiento adecuado y seguro.
+    </p>
+</fieldset>
+
+    <form action="dashboard.html" method="get">
+
+        <!-- Datos personales -->
+        <fieldset>
+            <legend>Datos Personales</legend>
+
+            <label for="nombre_completo">Nombre completo:</label>
+            <input type="text" id="nombre_completo" name="nombre_completo" required><br><br>
+
+            <label for="edad">Edad:</label>
+            <input type="number" id="edad" name="edad" required><br><br>
+
+            <label for="fecha_nacimiento">Fecha de nacimiento:</label>
+            <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required><br><br>
+
+            <label for="sexo">Sexo:</label>
+            <select id="sexo" name="sexo" required>
+                <option value="">Seleccione</option>
+                <option value="M">Masculino</option>
+                <option value="F">Femenino</option>
+            </select><br><br>
+
+            <label for="altura">Altura (cm):</label>
+            <input type="number" id="altura" name="altura" required><br><br>
+
+            <label for="peso">Peso (kg):</label>
+            <input type="number" id="peso" name="peso" required><br><br>
+
+            <label for="tipo_sangre">Tipo de sangre:</label>
+            <input type="text" id="tipo_sangre" name="tipo_sangre"><br><br>
+
+            <label for="telefono_contacto">Teléfono de contacto:</label>
+            <input type="tel" id="telefono_contacto" name="telefono_contacto"><br><br>
+
+            <label for="contacto_emergencia">Contacto de emergencia:</label>
+            <input type="text" id="contacto_emergencia" name="contacto_emergencia"><br><br>
+        </fieldset>
+
+        <!-- Historial médico -->
+        <fieldset>
+            <legend>Historial Médico</legend>
+
+            <label for="enfermedades">Enfermedades diagnosticadas:</label>
+            <textarea id="enfermedades" name="enfermedades" rows="2" cols="30"></textarea><br><br>
+
+            <label for="cirugias">Cirugías previas:</label>
+            <textarea id="cirugias" name="cirugias" rows="2" cols="30"></textarea><br><br>
+
+            <label for="hospitalizaciones">Hospitalizaciones previas:</label>
+            <textarea id="hospitalizaciones" name="hospitalizaciones" rows="2" cols="30"></textarea><br><br>
+        </fieldset>
+
+        <!-- Medicamentos y alergias -->
+        <fieldset>
+            <legend>Medicamentos y Alergias</legend>
+
+            <label for="medicamentos">Medicamentos que toma actualmente:</label>
+            <textarea id="medicamentos" name="medicamentos" rows="2" cols="30"></textarea><br><br>
+
+            <label for="alergias">Alergias conocidas:</label>
+            <textarea id="alergias" name="alergias" rows="2" cols="30"></textarea><br><br>
+        </fieldset>
+
+        <!-- Estilo de vida -->
+        <fieldset>
+            <legend>Estilo de Vida</legend>
+
+            <label for="fuma">¿Fuma?</label>
+            <select id="fuma" name="fuma">
+                <option value="">Seleccione</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select><br><br>
+
+            <label for="alcohol">¿Consume alcohol?</label>
+            <select id="alcohol" name="alcohol">
+                <option value="">Seleccione</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select><br><br>
+
+            <label for="ejercicio">Frecuencia de ejercicio:</label>
+            <input type="text" id="ejercicio" name="ejercicio"><br><br>
+
+            <label for="horas_sueno">Horas de sueño diarias:</label>
+            <input type="number" id="horas_sueno" name="horas_sueno" min="0" max="24"><br><br>
+
+            <label for="dieta">Descripción de la dieta:</label>
+            <textarea id="dieta" name="dieta" rows="2" cols="30"></textarea><br><br>
+        </fieldset>
+
+        <!-- Salud mental -->
+        <fieldset>
+            <legend>Salud Mental</legend>
+
+            <label for="ansiedad">¿Ha tenido ansiedad?</label>
+            <select id="ansiedad" name="ansiedad">
+                <option value="">Seleccione</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select><br><br>
+
+            <label for="depresion">¿Ha tenido depresión?</label>
+            <select id="depresion" name="depresion">
+                <option value="">Seleccione</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select><br><br>
+
+            <label for="estres">¿Ha sufrido estrés prolongado?</label>
+            <select id="estres" name="estres">
+                <option value="">Seleccione</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select><br><br>
+
+            <label for="problemas_sueno">¿Tiene problemas para dormir?</label>
+            <select id="problemas_sueno" name="problemas_sueno">
+                <option value="">Seleccione</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select><br><br>
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</body>
+</html>
